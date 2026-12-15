@@ -1,4 +1,4 @@
-#/usr/bin/env bash
+#!/usr/bin/env bash
 
 PASS=0
 FAIL=0
@@ -56,6 +56,7 @@ fi
 
 
 echo "Pavyko testu $PASS / $((PASS + FAIL))"
-if [[ "$FAILL" -eq 0 ]]; then
+if [[ "$FAILL" -gt 0 ]]; then
 	exit 1
 fi
+exit 0
