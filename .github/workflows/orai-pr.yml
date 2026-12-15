@@ -7,5 +7,5 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Paleidziam oru testa
-        run: bash orai-testas.sh
+        run: ./orai-testas.sh
         working-directory: failai
