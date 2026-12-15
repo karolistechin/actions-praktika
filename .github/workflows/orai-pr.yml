@@ -1,0 +1,11 @@
+name: Oru testas
+on: push
+
+jobs:
+  testai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Paleidziam oru testa
+        run: bash orai-testas.sh
+        working-directory: failai
